@@ -1,0 +1,20 @@
+notes on manifest.json, since it is the core of the plugin
+Generic names template and how it works. 
+Must have backend for processes to te mysql db and then the actual extension accessing the elements
+
+----------------- Key Portion On What is Needed and what it does-----------------------------
+
+Extension portion:
+manifest.json: for setting up perms and url stuff
+content.js: making buttons, event listeners, etc
+
+Backend portion:
+Database.js: connecting to database.
+server.js: connects from backend to the extension and other way around
+action.js: database actions. Queries, updates, accordingly. Will be simple implementation with button to trigger
+
+
+Seems simple, but might be hard, so will test
+
+
+

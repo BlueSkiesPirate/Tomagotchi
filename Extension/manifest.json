@@ -1,0 +1,14 @@
+{
+  "name": "Canvas Creatures Extension",
+  "description": "Extension that will work on canvas and link it back to a MySQL database",
+  "version": "1.0",
+  "permissions": ["storage"],
+  "manifest_version": 3,
+  "host_permissions": ["http://localhost:3000/*", "https://nyit.instructure.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://nyit.instructure.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}                       
