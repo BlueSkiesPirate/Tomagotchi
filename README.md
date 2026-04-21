@@ -1,3 +1,10 @@
+#Running the extension:
+step 1:  make sure that you do "npm run build" to save chnages to the "dist" so google can see them
+step 2: set up your extension at https:://extensions
+step 3: activate your extension and go to canvas
+
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
