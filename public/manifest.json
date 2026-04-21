@@ -1,0 +1,38 @@
+{
+    "manifest_version": 3,
+    "version": "1.0.0",
+    "name": "Chrome Extension Template",
+    "action":{
+        "default_popup": "index.html"
+    },
+    
+    "web_accessible_resources": [
+        {
+            "resources" : ["assets/*.svg","assets/*.png"],
+            "matches": ["<all_urls>"]
+        }
+    ],
+    "side_panel":{
+        "default_path": "index.html"
+    },
+    "background": {
+        "service_worker": "background.js"
+    },
+    "commands":{
+        "open_side_panel":{
+            "suggested_key":{
+                "default": "Ctrl+Shift+H",
+                "mac": "Command+Shift+H"
+            },
+            "description": "Opens the side Panel"
+        }
+    },
+    "content_scripts":[
+        {
+            "matches": [ "https://canvas.instructure.com/*"],
+            "js": ["content.js"]
+        }
+    ],
+    "permissions":["sidePanel", "scripting", "contextMenus","tabs"],
+    "host_permissions": ["http://*/*", "https://*/*"]
+}
