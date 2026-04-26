@@ -4,6 +4,7 @@ HOW TO SETUP
 GO DOWNLOAD FIRST
 
 GO TO server.js and change credentials for host, password, database if need to.
+
 RUN: npm install
 
 OPEN TERMINAL AND RUN: node server.js
