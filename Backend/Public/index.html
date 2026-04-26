@@ -1,0 +1,219 @@
+<!-- 
+It is kept in this folder because hdiing other files and only showing these
+-->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon"  href="src/assets/tomagotchi.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tomagotchi</title>
+      <link rel="stylesheet" href="/index.css" />
+  </head>
+<body>
+  <div class="app">
+    <div class="left-panel">
+      <div class="top-section">
+        <div class="action-column left-actions">
+          <button class="action-btn">Feed</button>
+          <button class="action-btn">shower</button>
+          <button class="action-btn">play</button>
+        </div>
+
+        <div class="pet-stage">
+          <div class="pet-screen">
+            <div class="pet-image-placeholder">
+              <img src="Images/hampter.png" alt="Hampters image">
+            </div>
+          </div>
+        </div>
+
+        <div class="action-column right-actions">
+          <button class="action-btn">wave</button>
+          <button class="action-btn">speak</button>
+          <button class="action-btn">jump</button>
+          <button class="action-btn">emote</button>
+        </div>
+      </div>
+
+      <div class="stats-panel">
+        <div class="pet-header">
+          <h1 class="pet-name">brochacho</h1>
+          <span class="pet-level">lvl 10</span>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stats-left">
+            <p>cleanlines: 90/100</p>
+            <p>hunger: 50/100</p>
+            <p>happines: 100/100</p>
+          </div>
+
+          <div class="stats-right">
+            <p>type: fire</p>
+            <p>age: 12</p>
+            <p>rarity: rare</p>
+            <p>born: 4/21/26</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="inventory-panel">
+      <h2 class="inventory-title">Inventory</h2>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="food">Food</button>
+        <button class="tab-btn" data-tab="tamagotchi">tomagotchi</button>
+        <button class="tab-btn" data-tab="eggs">eggs</button>
+      </div>
+
+      <div class="tab-underline"></div>
+
+      <p class="tab-subtitle" id="tabSubtitle">select food to feed</p>
+
+      <div class="tab-content active" id="food">
+        <div class="card-grid">
+          <div class="item-card">
+            <div class="card-image">image</div>
+            <div class="card-info">
+              <p class="card-title">chicken</p>
+              <p class="card-meta">+30 hunger</p>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="card-image">image</div>
+            <div class="card-info">
+              <p class="card-title">apple</p>
+              <p class="card-meta">+15 hunger</p>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="card-image">image</div>
+            <div class="card-info">
+              <p class="card-title">fish</p>
+              <p class="card-meta">+25 hunger</p>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="card-image">image</div>
+            <div class="card-info">
+              <p class="card-title">cake</p>
+              <p class="card-meta">+40 hunger</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tamagotchi">
+        <div class="card-grid">
+          <div class="item-card">
+            <div class="card-image">image</div>
+            <div class="card-info">
+              <p class="card-title">name: brochi</p>
+              <p class="card-meta">age: 12</p>
+              <p class="card-meta">type: fire</p>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="card-image">image</div>
+            <div class="card-info">
+              <p class="card-title">name: puffo</p>
+              <p class="card-meta">age: 4</p>
+              <p class="card-meta">type: water</p>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="card-image">image</div>
+            <div class="card-info">
+              <p class="card-title">name: sparko</p>
+              <p class="card-meta">age: 8</p>
+              <p class="card-meta">type: electric</p>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="card-image">image</div>
+            <div class="card-info">
+              <p class="card-title">name: mossy</p>
+              <p class="card-meta">age: 2</p>
+              <p class="card-meta">type: grass</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="eggs">
+        <div class="card-grid">
+          <div class="item-card">
+            <div class="card-image">image</div>
+            <div class="card-info">
+              <p class="card-title">type: fire</p>
+              <p class="card-meta">rarity: rare</p>
+              <p class="card-meta">time: 2h</p>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="card-image">image</div>
+            <div class="card-info">
+              <p class="card-title">type: water</p>
+              <p class="card-meta">rarity: common</p>
+              <p class="card-meta">time: 30m</p>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="card-image">image</div>
+            <div class="card-info">
+              <p class="card-title">type: electric</p>
+              <p class="card-meta">rarity: epic</p>
+              <p class="card-meta">time: 5h</p>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="card-image">image</div>
+            <div class="card-info">
+              <p class="card-title">type: earth</p>
+              <p class="card-meta">rarity: uncommon</p>
+              <p class="card-meta">time: 1h</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    const tabButtons = document.querySelectorAll(".tab-btn");
+    const tabContents = document.querySelectorAll(".tab-content");
+    const subtitle = document.getElementById("tabSubtitle");
+
+    const subtitles = {
+      food: "select food to feed",
+      tamagotchi: "your collected tamagotchis",
+      eggs: "available eggs to hatch"
+    };
+
+    tabButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const tabName = button.dataset.tab;
+
+        tabButtons.forEach((btn) => btn.classList.remove("active"));
+        tabContents.forEach((content) => content.classList.remove("active"));
+
+        button.classList.add("active");
+        document.getElementById(tabName).classList.add("active");
+        subtitle.textContent = subtitles[tabName];
+      });
+    });
+  </script>
+</body>
+</html>

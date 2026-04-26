@@ -4,10 +4,10 @@
   "version": "1.0",
   "permissions": ["storage"],
   "manifest_version": 3,
-  "host_permissions": ["http://localhost:3000/*", "https://nyit.instructure.com/*"],
+  "host_permissions": ["*://*.instructure.com/*", "http://localhost:3000/*"],
   "content_scripts": [
     {
-      "matches": ["https://nyit.instructure.com/*"],
+      "matches": ["*://*.instructure.com/*"],
       "js": ["content.js"]
     }
   ]
